@@ -75,11 +75,3 @@ Junior developer focused on building maintainable web applications and strengthe
 </div>
 
 <br>
-
-## Contact
-
-| Channel | Link |
-|---|---|
-| Portfolio | [rafgt.my.id](https://raflan.my.id) |
-| LinkedIn | [muhammad-risyad-raflan](https://linkedin.com/in/muhammad-risyad-raflan) |
-| Email | [myacodeservice@gmail.com](mailto:myacodeservice@gmail.com) |
